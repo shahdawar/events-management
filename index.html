@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Horizon</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Event Horizon</h1>
+  </header>
+
+  <main>
+
+    <!-- Search Bar + Add Event Button -->
+    <section class="top-controls">
+
+      <input type="text" id="searchInput" placeholder="Search events by name or date">
+
+      <button id="showFormBtn">
+        + Add Event
+      </button>
+
+    </section>
+
+
+    <!-- Hidden Form (Initially Not Visible) -->
+    <section class="form-section" id="formSection">
+      <h2>Add New Event</h2>
+      <form id="eventForm">
+        <div>
+          <label for="eventName">Event Name</label>
+          <input type="text" id="eventName" required>
+        </div>
+        <div>
+          <label for="eventDate">Event Date</label>
+          <input type="date" id="eventDate" required>
+        </div>
+        <div>
+          <label for="eventDescription">Event Description</label>
+          <textarea id="eventDescription" rows="4" required></textarea>
+        </div>
+        <div class="form-buttons">
+          <button type="submit" id="save">Save Event</button>
+          <button type="button" id="cancelBtn">Cancel</button>
+        </div>
+        <p id="warningMessage"></p>
+      </form>
+
+    </section>
+
+
+    <!-- Event Cards Section -->
+    <section class="events-section">
+      <h2>Events</h2>
+      <div id="eventList">
+        <!-- Sample Card -->
+        <article class="event-card">
+          <h3>Demo Card</h3>
+          <p class="event-date">
+            2029-06-15
+          </p>
+          <p class="event-description">
+            your new event willbe appear here.
+          </p>
+          <div class="card-buttons">
+            <button class="edit-btn" id="editBtn">
+              Edit
+            </button>
+            <button class="complete-btn" id="completeBtn">
+              Complete
+            </button>
+            <button class="delete-btn" id="deleteBtn">
+              Delete
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Shahzeb Ahmad. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
